@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Nguyen Van A",
+        "dob": "1990-05-12",
+        "gender": true,
+        "email": "nguyenvana@example.com",
+        "address": "123 Le Loi, Ho Chi Minh City"
+    },
+    {
+        "id": 2,
+        "name": "Tran Thi B",
+        "dob": "1985-09-20",
+        "gender": false,
+        "email": "tranthib@example.com",
+        "address": "456 Nguyen Trai, Hanoi"
+    },
+    {
+        "id": 3,
+        "name": "Le Van C",
+        "dob": "1992-01-15",
+        "gender": true,
+        "email": "levanc@example.com",
+        "address": "789 Hai Ba Trung, Da Nang"
+    },
+    {
+        "id": 4,
+        "name": "Pham Thi D",
+        "dob": "1988-12-05",
+        "gender": false,
+        "email": "phamthid@example.com",
+        "address": "12 Ton Duc Thang, Ho Chi Minh City"
+    },
+    {
+        "id": 5,
+        "name": "Hoang Van E",
+        "dob": "1995-07-30",
+        "gender": true,
+        "email": "hoangvane@example.com",
+        "address": "34 Tran Hung Dao, Hanoi"
+    }
+]
